@@ -1,0 +1,814 @@
+/* ==========================================================================
+   All Set Accounts — site styles
+   Colors and sizes come from design-reference.html.
+   ========================================================================== */
+
+:root {
+  --ink: #1B1F24;
+  --ink-muted: #4A4F57;
+  --paper: #FBFAF7;
+  --white: #FFFFFF;
+  --line: #E4E0D8;
+  --blue: #1F4E8C;
+  --blue-dark: #163A69;
+  --input-border: #8A8F98;
+  --photo-bg: #ECE8E0;
+  --photo-ink: #4A4F57;
+  --focus: #F2B705;
+
+  --font-body: "Atkinson Hyperlegible", Verdana, "Segoe UI", Tahoma, sans-serif;
+  --font-head: "Source Serif 4", Georgia, "Times New Roman", serif;
+
+  --wrap: 1120px;
+  --gutter: 32px;
+}
+
+/* ---------- Base ---------- */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 20px;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+p {
+  margin: 0;
+}
+
+img,
+svg {
+  max-width: 100%;
+}
+
+a {
+  color: var(--blue);
+}
+
+a:hover {
+  color: var(--blue-dark);
+}
+
+/* Visible focus for keyboard users, on every interactive element */
+:focus-visible {
+  outline: 4px solid var(--focus);
+  outline-offset: 3px;
+}
+
+.wrap {
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding-left: var(--gutter);
+  padding-right: var(--gutter);
+}
+
+.visually-hidden {
+  position: absolute !important;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ---------- Skip link ---------- */
+
+.skip-link {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 10;
+  padding: 12px 20px;
+  min-height: 44px;
+  background: var(--white);
+  color: var(--blue);
+  font-weight: 700;
+  border: 3px solid var(--blue);
+  border-radius: 10px;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: none;
+}
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 44px;
+  font-family: inherit;
+  font-weight: 700;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn-primary {
+  background: var(--blue);
+  color: var(--white);
+  border: 3px solid var(--blue);
+}
+
+.btn-primary:hover {
+  background: var(--blue-dark);
+  border-color: var(--blue-dark);
+  color: var(--white);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--blue);
+  border: 3px solid var(--blue);
+}
+
+.btn-outline:hover {
+  background: var(--white);
+  color: var(--blue-dark);
+  border-color: var(--blue-dark);
+}
+
+.btn-light {
+  background: var(--white);
+  color: var(--blue);
+  border: 3px solid var(--white);
+}
+
+.btn-light:hover {
+  background: var(--paper);
+  color: var(--blue-dark);
+}
+
+.btn svg {
+  flex: none;
+}
+
+/* ---------- Header ---------- */
+
+.site-header {
+  background: var(--white);
+  border-bottom: 2px solid var(--line);
+}
+
+.site-header .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 44px;
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 26px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.brand:hover {
+  color: var(--ink);
+}
+
+.brand svg {
+  flex: none;
+}
+
+.header-call {
+  font-size: 22px;
+  padding: 9px 19px;
+  border-radius: 10px;
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  padding-top: 64px;
+  padding-bottom: 64px;
+}
+
+.section-alt {
+  background: var(--white);
+  border-top: 2px solid var(--line);
+  border-bottom: 2px solid var(--line);
+}
+
+.section h2 {
+  margin: 0 0 12px;
+  font-size: 40px;
+}
+
+.section-lead {
+  max-width: 760px;
+  margin-bottom: 36px;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  padding-top: 72px;
+  padding-bottom: 64px;
+}
+
+.hero h1 {
+  margin: 0 0 24px;
+  max-width: 860px;
+  font-size: 56px;
+  line-height: 1.15;
+}
+
+.hero-lead {
+  max-width: 780px;
+  margin-bottom: 32px;
+  font-size: 24px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.hero-actions .btn-primary {
+  font-size: 24px;
+  padding: 15px 29px;
+}
+
+.hero-actions .btn-outline {
+  font-size: 22px;
+  padding: 15px 28px;
+}
+
+/* ---------- How it works ---------- */
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.step {
+  padding: 28px;
+  background: var(--paper);
+  border: 2px solid var(--line);
+  border-radius: 16px;
+}
+
+.step-number {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  margin-bottom: 16px;
+  border-radius: 50%;
+  background: var(--blue);
+  color: var(--white);
+  font-size: 26px;
+  font-weight: 700;
+}
+
+.step h3 {
+  margin: 0 0 10px;
+  font-size: 28px;
+}
+
+/* ---------- Why it matters ---------- */
+
+.why .section-lead {
+  margin-bottom: 32px;
+}
+
+.reasons {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 28px 40px;
+}
+
+.reasons h3 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+/* ---------- Prices ---------- */
+
+.prices h2 {
+  margin-bottom: 32px;
+}
+
+.price-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 24px;
+}
+
+.price-card {
+  display: flex;
+  flex-direction: column;
+  padding: 32px;
+  border: 2px solid var(--line);
+  border-radius: 16px;
+}
+
+.price-card-featured {
+  border: 3px solid var(--blue);
+}
+
+.price-card h3 {
+  margin: 0 0 8px;
+  font-size: 30px;
+}
+
+.price {
+  margin-bottom: 12px;
+  font-size: 44px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.price-note {
+  margin-top: 28px;
+}
+
+/* ---------- About ---------- */
+
+.about .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+  align-items: center;
+}
+
+.about-photo {
+  flex: 0 0 auto;
+  width: 320px;
+  max-width: 100%;
+  margin: 0;
+}
+
+.about-photo img,
+.photo-placeholder {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--photo-bg);
+  color: var(--photo-ink);
+  font-size: 18px;
+}
+
+.about-text {
+  flex: 1 1 420px;
+  min-width: 0;
+}
+
+.about h2 {
+  margin-bottom: 16px;
+}
+
+.about-text p + p {
+  margin-top: 16px;
+}
+
+.about-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 24px 0 0;
+  padding-left: 28px;
+}
+
+/* ---------- Book / contact ---------- */
+
+.book {
+  background: var(--blue);
+  color: var(--white);
+}
+
+.book .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 48px;
+}
+
+.book-text {
+  flex: 1 1 380px;
+  min-width: 0;
+}
+
+.book h2 {
+  margin-bottom: 16px;
+}
+
+.book-text > p:first-of-type {
+  margin-bottom: 28px;
+}
+
+.book-phone {
+  font-size: 28px;
+  padding: 15px 29px;
+}
+
+.book-email {
+  margin-top: 28px;
+}
+
+.book a:not(.btn) {
+  color: var(--white);
+  font-weight: 700;
+}
+
+.book a:not(.btn):hover {
+  color: var(--white);
+  text-decoration-thickness: 3px;
+}
+
+/* Links on blue need a light focus ring */
+.book :focus-visible {
+  outline-color: var(--white);
+}
+
+/* ---------- Call-back form ---------- */
+
+.callback {
+  flex: 1 1 420px;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 32px;
+  background: var(--white);
+  color: var(--ink);
+  border-radius: 16px;
+}
+
+.callback h3 {
+  margin: 0;
+  font-size: 28px;
+}
+
+.callback :focus-visible {
+  outline-color: var(--focus);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.field label {
+  font-weight: 700;
+}
+
+.field-hint {
+  font-weight: 400;
+  color: var(--ink-muted);
+}
+
+.field input,
+.field select {
+  width: 100%;
+  min-height: 56px;
+  padding: 14px;
+  font: inherit;
+  color: var(--ink);
+  background: var(--white);
+  border: 2px solid var(--input-border);
+  border-radius: 10px;
+}
+
+.field input:focus,
+.field select:focus {
+  border-color: var(--blue);
+}
+
+/* Honeypot for spam bots. Hidden from people and screen readers. */
+.honeypot {
+  display: none;
+}
+
+.callback .btn-primary {
+  width: 100%;
+  font-size: 22px;
+  padding: 13px 16px;
+}
+
+.form-warning {
+  margin: 0;
+  font-weight: 700;
+}
+
+/* ---------- Footer ---------- */
+
+.site-footer {
+  color: var(--ink-muted);
+  font-size: 18px;
+}
+
+.site-footer .wrap {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  justify-content: space-between;
+  padding-top: 32px;
+  padding-bottom: 32px;
+}
+
+/* ---------- Simple pages (thanks, 404) ---------- */
+
+.simple-page {
+  padding-top: 96px;
+  padding-bottom: 96px;
+}
+
+.simple-page h1 {
+  margin: 0 0 24px;
+  font-size: 56px;
+  line-height: 1.15;
+}
+
+.simple-page p {
+  max-width: 760px;
+  margin-bottom: 32px;
+  font-size: 24px;
+}
+
+.simple-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+}
+
+.simple-actions .btn {
+  font-size: 22px;
+  padding: 15px 28px;
+}
+
+/* ---------- Tablets ---------- */
+
+@media (max-width: 900px) {
+  .hero h1,
+  .simple-page h1 {
+    font-size: 46px;
+  }
+}
+
+/* ---------- Phones ---------- */
+
+@media (max-width: 600px) {
+  :root {
+    --gutter: 20px;
+  }
+
+  body {
+    font-size: 18px;
+  }
+
+  .brand {
+    font-size: 22px;
+  }
+
+  .header-call {
+    font-size: 20px;
+    width: 100%;
+  }
+
+  .hero {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .hero h1,
+  .simple-page h1 {
+    font-size: 36px;
+  }
+
+  .hero-lead,
+  .simple-page p {
+    font-size: 20px;
+  }
+
+  .hero-actions .btn,
+  .simple-actions .btn {
+    width: 100%;
+    font-size: 21px;
+  }
+
+  .section {
+    padding-top: 48px;
+    padding-bottom: 48px;
+  }
+
+  .section h2 {
+    font-size: 32px;
+  }
+
+  .step h3,
+  .callback h3 {
+    font-size: 24px;
+  }
+
+  .reasons h3 {
+    font-size: 23px;
+  }
+
+  .price-card,
+  .callback {
+    padding: 24px;
+  }
+
+  .price-card h3 {
+    font-size: 26px;
+  }
+
+  .price {
+    font-size: 38px;
+  }
+
+  .about-photo {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .book-phone {
+    width: 100%;
+    font-size: 24px;
+  }
+
+  .site-footer {
+    font-size: 17px;
+  }
+
+  .simple-page {
+    padding-top: 56px;
+    padding-bottom: 56px;
+  }
+}
+
+/* ---------- Print: clean black and white, no form ---------- */
+
+@media print {
+  @page {
+    margin: 2cm;
+  }
+
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    color: #000 !important;
+    box-shadow: none !important;
+  }
+
+  body {
+    font-size: 12pt;
+    line-height: 1.5;
+  }
+
+  .skip-link,
+  .callback,
+  .no-print,
+  .photo-placeholder {
+    display: none !important;
+  }
+
+  .wrap {
+    max-width: none;
+    padding: 0;
+  }
+
+  .section,
+  .hero,
+  .simple-page {
+    padding-top: 18pt;
+    padding-bottom: 18pt;
+  }
+
+  .section-alt {
+    border: 0;
+  }
+
+  .hero h1,
+  .simple-page h1 {
+    font-size: 26pt;
+  }
+
+  .section h2 {
+    font-size: 20pt;
+  }
+
+  .step h3,
+  .reasons h3,
+  .price-card h3 {
+    font-size: 15pt;
+  }
+
+  .hero-lead,
+  .simple-page p {
+    font-size: 13pt;
+  }
+
+  .price {
+    font-size: 20pt;
+  }
+
+  .btn {
+    display: inline;
+    min-height: 0;
+    padding: 0;
+    border: 0;
+    font-size: inherit;
+    text-decoration: none;
+  }
+
+  .btn svg,
+  .brand svg {
+    stroke: #000 !important;
+  }
+
+  .step,
+  .price-card {
+    border: 1pt solid #000 !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+
+  .step-number {
+    border: 1pt solid #000;
+  }
+
+  /* Print the phone number in full so it can be read off paper */
+  .print-phone {
+    display: block !important;
+    margin-top: 12pt;
+    font-size: 16pt;
+    font-weight: 700;
+  }
+
+  .site-footer .wrap {
+    border-top: 1pt solid #000;
+  }
+
+  a {
+    text-decoration: none;
+  }
+
+  h2,
+  h3 {
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+}
+
+.print-phone {
+  display: none;
+}
