@@ -58,7 +58,7 @@ Then open http://localhost:8000. On Windows, use `python` if `python3` is not fo
 1. Buy `allsetaccounts.help` from any registrar that sells `.help` domains.
 2. At the registrar, add these DNS records:
    - `A` records for the bare domain (`@`): `185.199.108.153`, `185.199.109.153`, `185.199.110.153`, `185.199.111.153`
-   - `CNAME` record: `www` → `<your-github-username>.github.io` (GitHub then sends `www.allsetaccounts.help` visitors to `allsetaccounts.help`)
+   - `CNAME` record: `www` → `ebwinters.github.io` (GitHub then sends `www.allsetaccounts.help` visitors to `allsetaccounts.help`)
 3. Commit and push. `CNAME` is already set.
 4. In **Settings → Pages**, enter `allsetaccounts.help` under **Custom domain** and click **Save**. GitHub checks the DNS, which can take up to a day.
 5. Once the check passes, tick **Enforce HTTPS**.
