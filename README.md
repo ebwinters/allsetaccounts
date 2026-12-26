@@ -1,6 +1,6 @@
 # All Set Accounts: website
 
-A one-page site for a small-group account security course for seniors in Seattle. It is plain HTML and CSS, with no build step and no JavaScript, and it is hosted on GitHub Pages.
+A one-page site for a small-group digital self-defense course in Seattle. It is plain HTML and CSS, with no build step and no JavaScript, and it is hosted on GitHub Pages.
 
 | File | What it is |
 | --- | --- |
