@@ -276,6 +276,11 @@ a:hover {
   padding: 15px 28px;
 }
 
+/* Keep "self-defense" on one line */
+.nowrap {
+  white-space: nowrap;
+}
+
 /* ---------- How it works ---------- */
 
 .steps {
@@ -390,6 +395,7 @@ a:hover {
 .photo-placeholder {
   display: block;
   width: 100%;
+  height: auto;
   aspect-ratio: 4 / 5;
   border-radius: 16px;
   object-fit: cover;
