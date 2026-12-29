@@ -154,7 +154,8 @@
     <section id="book" class="book" aria-labelledby="book-title">
       <div class="wrap section">
         <div class="book-text">
-          <!-- TODO: when classes are scheduled, list the dates, times and location here. -->
+          <!-- TODO: when classes are scheduled, list the dates, times and location here,
+               and add the same dates to the "Class date" dropdown in the form below. -->
           <div class="class-date">
             <h2 id="book-title">Dates coming soon</h2>
           </div>
@@ -162,11 +163,11 @@
         </div>
 
         <form class="signup" action="https://formspree.io/f/xaejopzw" method="POST" aria-labelledby="signup-title">
-          <h3 id="signup-title">Tell me when dates are set</h3>
+          <h3 id="signup-title">Sign up or ask a question</h3>
 
           <!-- Formspree settings: email subject line and the page to show after sending.
                -->
-          <input type="hidden" name="_subject" value="Class sign-up from the website">
+          <input type="hidden" name="subject" value="Class sign-up or question from the website">
           <input type="hidden" name="_next" value="https://allsetaccounts.help/thanks.html">
 
           <div class="field">
@@ -180,13 +181,34 @@
             <input id="signup-email" name="email" type="email" autocomplete="email" inputmode="email" required>
           </div>
 
+          <div class="field">
+            <label for="signup-phone">Your phone number (optional)</label>
+            <input id="signup-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+
+          <div class="field">
+            <label for="signup-date">Class date</label>
+            <select id="signup-date" name="class_date">
+              <!-- CLASS DATES: one line per class. To add one, add a line like this below, with the real date:
+                   <option>Saturday, January 1, 10 am to 1 pm</option>
+                   To remove a class, delete its line. -->
+              <option>Next available class</option>
+              <option>No date, just a question</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="signup-message">Any other questions? (optional)</label>
+            <textarea id="signup-message" name="message" rows="4"></textarea>
+          </div>
+
           <!-- Spam trap: people never see this field, bots fill it in -->
           <div class="honeypot" aria-hidden="true">
             <label for="signup-gotcha">Leave this empty</label>
             <input id="signup-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
           </div>
 
-          <button class="btn btn-primary" type="submit">Email me the dates</button>
+          <button class="btn btn-primary" type="submit">Send</button>
 
           <p class="form-warning">Please don't type passwords or account details here.</p>
         </form>

@@ -521,7 +521,8 @@ a:hover {
 }
 
 .field input,
-.field select {
+.field select,
+.field textarea {
   width: 100%;
   min-height: 56px;
   padding: 14px;
@@ -532,8 +533,13 @@ a:hover {
   border-radius: 10px;
 }
 
+.field textarea {
+  resize: vertical;
+}
+
 .field input:focus,
-.field select:focus {
+.field select:focus,
+.field textarea:focus {
   border-color: var(--blue);
 }
 
