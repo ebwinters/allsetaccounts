@@ -1,11 +1,12 @@
 # All Set Accounts: website
 
-A one-page site for a small-group digital self-defense class in Seattle. It is plain HTML and CSS, with no build step and no JavaScript, and it is hosted on GitHub Pages.
+A one-page site for a small-group digital self-defense class in Seattle. It is plain HTML and CSS, with no build step and one small script for the sign-up form, and it is hosted on GitHub Pages.
 
 | File | What it is |
 | --- | --- |
 | `index.html` | The home page |
 | `styles.css` | All styles, including the print stylesheet |
+| `form.js` | Sends the sign-up form and clears it afterwards |
 | `thanks.html` | Shown after someone sends the sign-up form |
 | `404.html` | "Page not found" |
 | `favicon.svg` | The padlock icon |

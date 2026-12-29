@@ -559,6 +559,20 @@ a:hover {
   padding: 13px 16px;
 }
 
+.form-error {
+  color: #B3261E;
+  font-weight: 700;
+}
+
+.signup .form-error a {
+  color: inherit;
+}
+
+.signup .btn:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
 .form-warning {
   margin: 0;
   font-weight: 700;
