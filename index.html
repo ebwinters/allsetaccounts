@@ -154,7 +154,8 @@
     <section id="book" class="book" aria-labelledby="book-title">
       <div class="wrap section">
         <div class="book-text">
-          <!-- TODO: when classes are scheduled, list the dates, times and location here. -->
+          <!-- TODO: when classes are scheduled, list the dates, times and location here,
+               and add the same dates to the "Class date" dropdown in the form below. -->
           <div class="class-date">
             <h2 id="book-title">Dates coming soon</h2>
           </div>
@@ -162,22 +163,47 @@
         </div>
 
         <form class="signup" action="https://formspree.io/f/xaejopzw" method="POST" aria-labelledby="signup-title">
-          <h3 id="signup-title">Tell me when dates are set</h3>
+          <h3 id="signup-title">Sign up or ask a question</h3>
 
           <!-- Formspree settings: email subject line and the page to show after sending.
                -->
-          <input type="hidden" name="_subject" value="Class sign-up from the website">
+          <input type="hidden" name="subject" value="Class sign-up or question from the website">
           <input type="hidden" name="_next" value="https://allsetaccounts.help/thanks.html">
 
           <div class="field">
-            <label for="signup-name">Your name</label>
+            <label for="signup-name">Your name <span class="required" aria-hidden="true">*</span></label>
             <input id="signup-name" name="name" type="text" autocomplete="name" required>
           </div>
 
           <!-- Formspree also uses this as the reply-to address, so you can just hit Reply. -->
           <div class="field">
-            <label for="signup-email">Your email</label>
+            <label for="signup-email">Your email <span class="required" aria-hidden="true">*</span></label>
             <input id="signup-email" name="email" type="email" autocomplete="email" inputmode="email" required>
+          </div>
+
+          <div class="field">
+            <label for="signup-phone">Your phone number (optional)</label>
+            <input id="signup-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+          </div>
+
+          <div class="field">
+            <label for="signup-date">Class date</label>
+            <select id="signup-date" name="class_date">
+              <option value="">Choose a date</option>
+              <!-- CLASS DATES: one line per class. To add or remove a class, add or delete a line.
+                   TODO: these six are made-up placeholders. Replace them with real dates before launch. -->
+              <option>Sat, Jan 16, 10 am to 1 pm</option>
+              <option>Wed, Jan 27, 1 pm to 4 pm</option>
+              <option>Sat, Feb 6, 10 am to 1 pm</option>
+              <option>Thu, Feb 18, 1 pm to 4 pm</option>
+              <option>Sat, Mar 6, 10 am to 1 pm</option>
+              <option>Tue, Mar 16, 1 pm to 4 pm</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="signup-message">Any other questions? (optional)</label>
+            <textarea id="signup-message" name="message" rows="4"></textarea>
           </div>
 
           <!-- Spam trap: people never see this field, bots fill it in -->
@@ -186,7 +212,7 @@
             <input id="signup-gotcha" type="text" name="_gotcha" tabindex="-1" autocomplete="off">
           </div>
 
-          <button class="btn btn-primary" type="submit">Email me the dates</button>
+          <button class="btn btn-primary" type="submit">Send</button>
 
           <p class="form-warning">Please don't type passwords or account details here.</p>
         </form>
