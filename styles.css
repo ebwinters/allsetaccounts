@@ -459,9 +459,8 @@ a:hover {
   border-radius: 16px;
 }
 
-.class-date h3 {
-  margin: 0 0 8px;
-  font-size: 28px;
+.class-date h2 {
+  margin: 0;
 }
 
 .book-email {
@@ -789,14 +788,6 @@ a:hover {
     border: 1pt solid #000;
   }
 
-  /* Print the email address in full so it can be read off paper */
-  .print-email {
-    display: block !important;
-    margin-top: 12pt;
-    font-size: 16pt;
-    font-weight: 700;
-  }
-
   .site-footer .wrap {
     border-top: 1pt solid #000;
   }
@@ -810,8 +801,4 @@ a:hover {
     page-break-after: avoid;
     break-after: avoid;
   }
-}
-
-.print-email {
-  display: none;
 }
