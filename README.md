@@ -6,7 +6,7 @@ A one-page site for a small-group digital self-defense class in Seattle. It is p
 | --- | --- |
 | `index.html` | The home page |
 | `styles.css` | All styles, including the print stylesheet |
-| `thanks.html` | Shown after someone sends the call-back form |
+| `thanks.html` | Shown after someone sends the sign-up form |
 | `404.html` | "Page not found" |
 | `favicon.svg` | The padlock icon |
 | `images/` | Holds the owner's photo and the share image |

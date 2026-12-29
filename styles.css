@@ -210,7 +210,7 @@ a:hover {
   flex: none;
 }
 
-.header-call {
+.header-book {
   font-size: 22px;
   padding: 9px 19px;
   border-radius: 10px;
@@ -453,13 +453,14 @@ a:hover {
   margin-bottom: 16px;
 }
 
-.book-text > p:first-of-type {
-  margin-bottom: 28px;
+.class-date {
+  padding: 24px 28px;
+  border: 2px solid var(--white);
+  border-radius: 16px;
 }
 
-.book-phone {
-  font-size: 28px;
-  padding: 15px 29px;
+.class-date h2 {
+  margin: 0;
 }
 
 .book-email {
@@ -481,9 +482,9 @@ a:hover {
   outline-color: var(--white);
 }
 
-/* ---------- Call-back form ---------- */
+/* ---------- Sign-up form ---------- */
 
-.callback {
+.signup {
   flex: 1 1 420px;
   min-width: 0;
   display: flex;
@@ -495,12 +496,12 @@ a:hover {
   border-radius: 16px;
 }
 
-.callback h3 {
+.signup h3 {
   margin: 0;
   font-size: 28px;
 }
 
-.callback :focus-visible {
+.signup :focus-visible {
   outline-color: var(--focus);
 }
 
@@ -541,7 +542,7 @@ a:hover {
   display: none;
 }
 
-.callback .btn-primary {
+.signup .btn-primary {
   width: 100%;
   font-size: 22px;
   padding: 13px 16px;
@@ -623,7 +624,7 @@ a:hover {
     font-size: 22px;
   }
 
-  .header-call {
+  .header-book {
     font-size: 20px;
     width: 100%;
   }
@@ -659,7 +660,7 @@ a:hover {
   }
 
   .step h3,
-  .callback h3 {
+  .signup h3 {
     font-size: 24px;
   }
 
@@ -668,7 +669,7 @@ a:hover {
   }
 
   .price-card,
-  .callback {
+  .signup {
     padding: 24px;
   }
 
@@ -683,11 +684,6 @@ a:hover {
   .about-photo {
     width: 100%;
     max-width: 320px;
-  }
-
-  .book-phone {
-    width: 100%;
-    font-size: 24px;
   }
 
   .site-footer {
@@ -721,7 +717,7 @@ a:hover {
   }
 
   .skip-link,
-  .callback,
+  .signup,
   .no-print,
   .photo-placeholder {
     display: none !important;
@@ -792,14 +788,6 @@ a:hover {
     border: 1pt solid #000;
   }
 
-  /* Print the phone number in full so it can be read off paper */
-  .print-phone {
-    display: block !important;
-    margin-top: 12pt;
-    font-size: 16pt;
-    font-weight: 700;
-  }
-
   .site-footer .wrap {
     border-top: 1pt solid #000;
   }
@@ -813,8 +801,4 @@ a:hover {
     page-break-after: avoid;
     break-after: avoid;
   }
-}
-
-.print-phone {
-  display: none;
 }
