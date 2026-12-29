@@ -171,13 +171,13 @@
           <input type="hidden" name="_next" value="https://allsetaccounts.help/thanks.html">
 
           <div class="field">
-            <label for="signup-name">Your name</label>
+            <label for="signup-name">Your name <span class="required" aria-hidden="true">*</span></label>
             <input id="signup-name" name="name" type="text" autocomplete="name" required>
           </div>
 
           <!-- Formspree also uses this as the reply-to address, so you can just hit Reply. -->
           <div class="field">
-            <label for="signup-email">Your email</label>
+            <label for="signup-email">Your email <span class="required" aria-hidden="true">*</span></label>
             <input id="signup-email" name="email" type="email" autocomplete="email" inputmode="email" required>
           </div>
 
@@ -189,11 +189,15 @@
           <div class="field">
             <label for="signup-date">Class date</label>
             <select id="signup-date" name="class_date">
-              <!-- CLASS DATES: one line per class. To add one, add a line like this below, with the real date:
-                   <option>Saturday, January 1, 10 am to 1 pm</option>
-                   To remove a class, delete its line. -->
-              <option>Next available class</option>
-              <option>No date, just a question</option>
+              <option value="">Choose a date</option>
+              <!-- CLASS DATES: one line per class. To add or remove a class, add or delete a line.
+                   TODO: these six are made-up placeholders. Replace them with real dates before launch. -->
+              <option>Sat, Jan 16, 10 am to 1 pm</option>
+              <option>Wed, Jan 27, 1 pm to 4 pm</option>
+              <option>Sat, Feb 6, 10 am to 1 pm</option>
+              <option>Thu, Feb 18, 1 pm to 4 pm</option>
+              <option>Sat, Mar 6, 10 am to 1 pm</option>
+              <option>Tue, Mar 16, 1 pm to 4 pm</option>
             </select>
           </div>
 

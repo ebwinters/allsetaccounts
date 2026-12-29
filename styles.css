@@ -515,6 +515,11 @@ a:hover {
   font-weight: 700;
 }
 
+/* Red star on required fields */
+.required {
+  color: #B3261E;
+}
+
 .field-hint {
   font-weight: 400;
   color: var(--ink-muted);
